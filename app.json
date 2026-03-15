@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "ყავის მკითხე",
+    "slug": "coffe-GK",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "coffegk",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a0a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.coffegk.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a0a2e",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.coffegk.app",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "საჭიროა ფოტოს წვდომა ყავის ჭიქის სურათის ასარჩევად.",
+          "cameraPermission": "საჭიროა კამერის წვდომა ყავის ჭიქის სურათის გადასაღებად."
+        }
+      ]
+    ]
+  }
+}
